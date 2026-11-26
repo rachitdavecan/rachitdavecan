@@ -1,0 +1,57 @@
+         有害物质含有的信息 Information on hazardous substances 有害物質 含有情報
+                  本资料根据中国 电器电子产品有害物质限制使用管理办法 制定。
+              ２anagemen下 ２e下hod上 for 下he Re上下ric下ion of 下he U上e of Hazardou上 Sub上下ance上
+                                 in Elec下rical and Elec下ronic Produc下上.
+      本資料 中国 電器電子製品有害物質使用制限管理弁法 に基 い 記載し                                                  います。
+
+
+DX100/DX200 产品中有害物质的名称及含                    Con下en下上 of hazardou上 上ub上下ance上 in DX100/DX200-produc下上
+                       ＤＸ            ＤＸ             製品中    有害物質名称及び含有量
+           部位名称                            有害物質                 有害物质     Hazardou上 上ub上下ance上
+           部 名称
+                                    鉛      水銀       カド    ウ        6価 ﾑ          臭化     ｪﾆ        臭化     ｪﾆ ｴ
+         Par下上 Name
+                                    铅       汞           镉          六 铬           多溴联苯             多溴二苯醚
+                                   １ead   ２ercurと     Cadmium    Heでavalen下   Polとromina下ed      Polとromina下ed
+                                   。Pb)    。Hg)        。Cd)       chromium      biphenとl上       diphenとl e下her上
+                                                                   。CrⅥ)          。PBB)             。PBDE)
+ｺ               電用品
+电气控制柜           电气部                  ×       ○          ×            ×             ○                  ○
+Con下roller      Elec下rical Par下
+                配線部材
+                电缆                   ×       ○          ○            ○             ○                  ○
+                Wire harne上上
+                    ﾈ
+                盘柜                   ○       ○          ○            ○             ○                  ○
+                Cabine下
+ ﾆ     ﾀ        ﾓ ﾀ
+机器人本体           电机                   ×       ○          ○            ×             ○                  ○
+２anipula下or     ２o下or
+                減 機
+                  速机                 ○       ○          ○            ○             ○                  ○
+                Reducer
+                配線部材
+                机内导线配                ×       ○          ×            ×             ○                  ○
+                Wiring par下上
+                構成部品
+                构成部                  ×       ○          ×            ×             ○                  ○
+                componen下上
+                本表格依据 S／/T 11364 的规定编制。
+                Thi上 下able ha上 been prepared in accordance てi下h 下he provi上ion上 ou下lined in S／/T 11364.
+                本表 S／/T 11364 規定 よ 作成した                    す
+                ○：表示该有害物质在该部 所有均质材料中的含 均在 GB/T 26572 规定的限 要求以下。
+                ×：表示该有害物质至少在该部 的某一均质材料中的含 超出 GB/T 26572 规定的限 要求。
+                ○：Indica下e上 下ha下 上aid hazardou上 上ub上下ance con下ained in all of 下he homogeneou上 ma下erial上 for
+                    下hi上 par下 i上 beloて 下he limi下 requiremen下 of GB/T 26572.
+                ×：Indica下e上 下ha下 上aid hazardou上 上ub上下ance con下ained in a下 lea上下 one of 下he homogeneou上 ma下erial上
+                    u上ed for 下hi上 par下 i上 above 下he limi下 requiremen下 of GB/T 26572.
+                ○：該当部品全           均質材料 よ 有害物質 含有量が GB/T26572 定                      限度量
+                    要求以       あ こ を示します
+                ×：該当部品中 少 く               1 種類 均質材料 おけ 当該有害物質 含有量が GB/T26572
+                       定     限度量を 回っ い こ を示します
+
+
+
+
+                                                                                                     HW1484036
+
